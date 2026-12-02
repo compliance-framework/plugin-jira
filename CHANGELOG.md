@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.6](https://github.com/compliance-framework/plugin-jira/compare/v0.2.5...v0.2.6) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.9.7 ([#34](https://github.com/compliance-framework/plugin-jira/issues/34)) ([2b37558](https://github.com/compliance-framework/plugin-jira/commit/2b37558c26859959c5f01a76078892b0cb60f546))
+* **deps:** update security fixes (gomod) [security] ([#32](https://github.com/compliance-framework/plugin-jira/issues/32)) ([1698c04](https://github.com/compliance-framework/plugin-jira/commit/1698c0415067751a36fa019b2c6ae8e1f561f09e))
+
 ## [0.2.5](https://github.com/compliance-framework/plugin-jira/compare/v0.2.4...v0.2.5) (2026-11-02)
 
 
