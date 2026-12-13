@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/compliance-framework/plugin-jira/compare/v0.2.6...v0.2.7) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#36](https://github.com/compliance-framework/plugin-jira/issues/36)) ([c36e6b5](https://github.com/compliance-framework/plugin-jira/commit/c36e6b5f09a51abf9c33f83cdac3dd4b6b67ef29))
+
 ## [0.2.6](https://github.com/compliance-framework/plugin-jira/compare/v0.2.5...v0.2.6) (2026-12-02)
 
 
